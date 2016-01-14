@@ -41,8 +41,6 @@ Dynamo可以设计各种相关的行为。Dynamo可以不断扩大,有以下的�
 一个激动人心的时学习刻即将来了,让我们一起开始Dynamo的学习吧！
 
 ---
-### The Dynamo Primer Project
----
 ###  dynamo指导项目
 
 dynamo是个开源项目,由马特Jezyk和Autodesk的Dynamo的开发团队共开发.
